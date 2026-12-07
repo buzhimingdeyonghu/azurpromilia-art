@@ -36,6 +36,7 @@ B站  https://www.bilibili.com/video/BV1MmkQznE1q/
 | 目录 | 内容 | 数量 | 状态 |
 |---|---|---|---|
 | [`loading/`](loading/) | 加载界面背景图，2048×736 PNG | 20 张 | ✅ 已收录 |
+| [`constellation/`](constellation/) | 角色定弦（命座）大图，2048×1133 PNG | 24 张 | ✅ 已收录 |
 | `ui/` | UI 图标、界面素材 | — | 待补 |
 | `character/` | 角色立绘、头像 | — | 待补 |
 | `bgm/` | 音乐、音效 | — | 待补 |
@@ -51,6 +52,23 @@ B站  https://www.bilibili.com/video/BV1MmkQznE1q/
 **`loading/tex_bg_loading_113.png`** —— 国服配置表把加载界面的背景引用从 113 换成了 112，日服保持 113。
 
 详细对比见 [`loading/README.md`](loading/README.md)。
+
+---
+
+## 定弦（命座）
+
+`constellation/` 每个角色一张**定弦解锁态大图**，原尺寸 2048×1133。
+
+定弦是角色养成界面（按 C 进入）里的命座页，这张是该页的主视觉。
+
+```
+constellation/
+├── 101003_寒悠悠/bg.png
+├── 101007_芃芃/bg.png
+└── …（共 24 个角色）
+```
+
+**完整的定弦素材（未解锁态、三张小图、名字条，共 216 张）在网盘**，仓库只放每角色一张大图，避免仓库过重。
 
 ---
 
