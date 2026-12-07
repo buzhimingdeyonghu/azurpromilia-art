@@ -44,7 +44,7 @@ constellation/<角色ID>_<角色名>/bg.png
 仓库只放每角色一张大图。完整的定弦素材共 216 张（含未解锁态、三张小图、名字条）在**网盘**：
 
 ```
-https://pan.quark.cn/s/5569c6b6c4de?pwd=x27Z    提取码 x27Z
+https://pan.quark.cn/s/7026edc98e5b?pwd=ifKp    提取码 ifKp
 ```
 
 ## 说明

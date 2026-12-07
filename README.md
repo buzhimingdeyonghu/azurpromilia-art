@@ -13,8 +13,8 @@
 **网盘镜像**（打包好，适合一次拿全）：
 
 ```
-夸克网盘  https://pan.quark.cn/s/5569c6b6c4de?pwd=x27Z
-提取码    x27Z
+加载图    https://pan.quark.cn/s/5569c6b6c4de?pwd=x27Z    提取码 x27Z
+定弦图    https://pan.quark.cn/s/7026edc98e5b?pwd=ifKp    提取码 ifKp
 ```
 
 > 网盘的是打包件，更新可能滞后于仓库；要最新版本以仓库为准。
@@ -26,7 +26,8 @@
 这批图的介绍视频：
 
 ```
-B站  https://www.bilibili.com/video/BV1MmkQznE1q/
+加载图  B站  https://www.bilibili.com/video/BV1MmkQznE1q/
+定弦图  B站  https://www.bilibili.com/video/BV18Tk9zxErG/
 ```
 
 ---
